@@ -1,0 +1,57 @@
+[
+  {
+    "id": "AIDS",
+    "Subjects": [
+      {
+        "id": "AI-II",
+        "modules": [
+          {
+            "id": "I",
+            "Units": [
+              {
+                "id": "Probabilistic Reasoning I",
+                "resources": [
+                  {
+                    "title": "Bayes Theorem",
+                    "type": "url",
+                    "url": "https://www.geeksforgeeks.org/maths/bayes-theorem/"
+                  },
+                  {
+                    "title": "Naive Bayes Classifiers",
+                    "type": "url",
+                    "url": "https://www.geeksforgeeks.org/machine-learning/naive-bayes-classifiers/"
+                  },
+                  {
+                    "title": "Bayesian Belief Networks",
+                    "type": "url",
+                    "url": "https://www.geeksforgeeks.org/machine-learning/basic-understanding-of-bayesian-belief-networks/"
+                  }
+                ]
+              },
+              {
+                "id": "Probabilistic Reasoning II",
+                "resources": [
+                  {
+                    "title": "Hidden Markov Model",
+                    "type": "url",
+                    "url": "https://www.geeksforgeeks.org/machine-learning/hidden-markov-model-in-machine-learning/"
+                  },
+                  {
+                    "title": "Kalman Filter Explained",
+                    "type": "url",
+                    "url": "https://thekalmanfilter.com/kalman-filter-explained-simply/"
+                  },
+                  {
+                    "title": "HMM Python Libraries",
+                    "type": "url",
+                    "url": "https://www.tutorialspoint.com/what-is-the-best-python-library-for-hidden-markov-models"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
